@@ -94,7 +94,6 @@
     <div class="modal-content">
       <div class="modal-header">
         <div>
-          <div id="modalQuestionRef" class="font-monospace small text-body-secondary"></div>
           <h3 id="modalCategory"></h3>
         </div>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
@@ -291,7 +290,6 @@ function imageOptions(q, qi) {
   else btn.classList.add(...(isList ? ["text-body-secondary"] : ["btn-outline-secondary", "opacity-50"]));
 });
 
-    $("modalQuestionRef").textContent = `ITEM ${pad(q.id)}`;
     $("modalCategory").textContent = q.category;
     $("modalExplanationText").textContent = q.explanation;
     modal.show();
