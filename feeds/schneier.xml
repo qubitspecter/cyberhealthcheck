@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-01T12:02:56Z</updated>
+	<updated>2026-12-02T12:05:09Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,31 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Location Detection Using Quantum Mechanics]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html" />
+
+		<id>https://www.schneier.com/?p=73047</id>
+		<updated>2026-12-02T12:05:09Z</updated>
+		<published>2026-12-02T12:04:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="geolocation" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained.</p>
+<p>The prover uses the bits to determine how to measure the photon and send back their results. If the result comes back within the expected time window imposed by the speed of light, and the statistical correlations look consistent, then the verifiers know the prover isn&#8217;t lying about their location.</p>
+<p>&#8220;This protocol is a bit like a quantum version of sonar or radar,&#8221; Shalm said. &#8220;Just like dolphins use the round-trip time of sound to map out their environment and judge distance, we use the timing of signals to locate where the quantum measurement took place.&#8221;</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html#comments" thr:count="3" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html/feed/atom/" thr:count="3" />
+			<thr:total>3</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -75,9 +100,9 @@
 <p>Where Democrats cannot work with Republicans, they should jump at the opportunity to draw a contrast for voters. The party needs to go into 2028 with a positive vision, one that could lead to more and more enduring change.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html#comments" thr:count="1" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html/feed/atom/" thr:count="1" />
-			<thr:total>1</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html#comments" thr:count="14" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html/feed/atom/" thr:count="14" />
+			<thr:total>14</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -127,9 +152,9 @@
 <p>EDITED TO ADD: <i>The Guardian</i> is <a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers">reporting</a> that Anthropic has a cryptanalytic result against ML-KEM, a lattice-based algorithm that is a NIST post-quantum encryption standard. Also, that the attack requires a quantum computer. We don&#8217;t have one of those in anything but toy versions yet.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html#comments" thr:count="17" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html/feed/atom/" thr:count="17" />
-			<thr:total>17</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html#comments" thr:count="23" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html/feed/atom/" thr:count="23" />
+			<thr:total>23</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -157,9 +182,9 @@
 <p>We can build AI systems that augment people rather than replace them, that distribute power rather than concentrate it, and that support human agency rather than diminish it. Some of the ways to do this are already being talked about: making AI companies liable for the effects of their products and services; breaking up tech monopolies; removing external harms from AI by taxing and regulating the industry properly; building public AI as an alternative to corporate AI. But some of this might take us stepping outside the confines of the market system. As long as money controls politics, very little will get done.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html#comments" thr:count="9" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html/feed/atom/" thr:count="9" />
-			<thr:total>9</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html#comments" thr:count="10" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html/feed/atom/" thr:count="10" />
+			<thr:total>10</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -183,9 +208,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="10" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="10" />
-			<thr:total>10</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="11" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="11" />
+			<thr:total>11</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -333,29 +358,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html#comments" thr:count="52" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html/feed/atom/" thr:count="52" />
 			<thr:total>52</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Opening a 400-Year-Old Cryptex]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html" />
-
-		<id>https://www.schneier.com/?p=72961</id>
-		<updated>2026-11-20T12:04:54Z</updated>
-		<published>2026-11-20T12:04:46Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="history of cryptography" />
-		<summary type="html"><![CDATA[<p>Researchers used CT scanning technology to recover the code and <a href="https://www.bbc.com/news/articles/c69qz9jzq4jro">open</a> a 400-year-old cryptex padlock.</p>
-<p>You can buy a USB-drive <a href="https://puzzleboxworld.com/products/cryptex-antique-gold-color-usb-flash-drive-16-gb">cryptex</a>.</p>
-]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html"><![CDATA[<p>Researchers used CT scanning technology to recover the code and <a href="https://www.bbc.com/news/articles/c69qz9jzq4jro">open</a> a 400-year-old cryptex padlock.</p>
-<p>You can buy a USB-drive <a href="https://puzzleboxworld.com/products/cryptex-antique-gold-color-usb-flash-drive-16-gb">cryptex</a>.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html#comments" thr:count="11" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html/feed/atom/" thr:count="11" />
-			<thr:total>11</thr:total>
 			</entry>
 	</feed>
