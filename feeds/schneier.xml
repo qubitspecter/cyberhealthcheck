@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-03T17:10:39Z</updated>
+	<updated>2026-12-04T12:02:54Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,35 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Detecting Police Cars Using Wi-Fi and Bluetooth]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" />
+
+		<id>https://www.schneier.com/?p=73052</id>
+		<updated>2026-12-04T12:02:54Z</updated>
+		<published>2026-12-04T12:02:30Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Android" /><category scheme="https://www.schneier.com/" term="Bluetooth" /><category scheme="https://www.schneier.com/" term="cars" /><category scheme="https://www.schneier.com/" term="police" /><category scheme="https://www.schneier.com/" term="Wi-Fi" />
+		<summary type="html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="0" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="0" />
+			<thr:total>0</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -53,9 +82,9 @@
 <p>EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of &#8220;broken&#8221; than normal people do.) I don&#8217;t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="22" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="22" />
-			<thr:total>22</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="37" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="37" />
+			<thr:total>37</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -78,9 +107,9 @@
 <p>This is why Apple stopped providing its Advanced Data Protection capability in the UK.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html#comments" thr:count="6" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html/feed/atom/" thr:count="6" />
-			<thr:total>6</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html#comments" thr:count="7" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html/feed/atom/" thr:count="7" />
+			<thr:total>7</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -276,9 +305,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="15" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="15" />
-			<thr:total>15</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -340,35 +369,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html#comments" thr:count="0" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html/feed/atom/" thr:count="0" />
 			<thr:total>0</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[We Get the Infrastructure We Pay For]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html" />
-
-		<id>https://www.schneier.com/?p=72991</id>
-		<updated>2026-11-24T12:06:54Z</updated>
-		<published>2026-11-24T12:06:50Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="cybersecurity" /><category scheme="https://www.schneier.com/" term="economics of security" /><category scheme="https://www.schneier.com/" term="resilience" />
-		<summary type="html"><![CDATA[<p><em>This essay originally appeared as part of a <a href="https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p>
-<p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they&#8217;re not the result of cyberattacks. They&#8217;re not even related to AI. (Well, that&#8217;s mostly true. The NSA will probably never tell us what went wrong.) It&#8217;s really just a series of unfortunate coincidences.</p>
-<p>Our computerized infrastructure is vulnerable and fragile. Much of it is old, and has been incrementally patched and upgraded. A surprising amount of it is maintained by hobbyists, without any recompense. And more and more of it is centralized: the same systems affecting many different aspects of our lives and society. In many cases, it just barely works. And when it fails, it tends to fail badly...</p>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html"><![CDATA[<p><em>This essay originally appeared as part of a <a href="https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p>
-<p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they&#8217;re not the result of cyberattacks. They&#8217;re not even related to AI. (Well, that&#8217;s mostly true. The NSA will probably never tell us what went wrong.) It&#8217;s really just a series of unfortunate coincidences.</p>
-<p>Our computerized infrastructure is vulnerable and fragile. Much of it is old, and has been incrementally patched and upgraded. A surprising amount of it is maintained by hobbyists, without any recompense. And more and more of it is centralized: the same systems affecting many different aspects of our lives and society. In many cases, it just barely works. And when it fails, it tends to fail badly.</p>
-<p>There are a lot of technological reasons why this is true, but they are all downstream of the economic ones. The technologies we rely on are built and maintained within our economic system&#8212;and that&#8217;s where the core problem lies.</p>
-<p>Security, safety, resilience, redundancy, recoverability&#8212;these are all essential parts of reliable technology, but they are all costs.</p>
-<p>More importantly, they are inefficient: costs that feel wasteful until something bad happens. Modern shareholder capitalism, and private equity in particular, squeeze all inefficiencies out of a company in pursuit of near-term profits. Competition, with multiple companies competing to do the same thing, is another inefficiency. Monopolization removes that in pursuit of near-term profits.</p>
-<p>The result is brittle systems, single points of failure. They&#8217;re more susceptible to cyberattack&#8212;both human and AI-fueled&#8212;and more susceptible to random mistakes. The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.</p>
-<p>Fixing this is technical, but it&#8217;s political first. It requires changing incentives, and that involves regulation and control. &#8220;What to do&#8221; is easy; finding the political will to stand up to moneyed interests and do it is hard.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html#comments" thr:count="20" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html/feed/atom/" thr:count="20" />
-			<thr:total>20</thr:total>
 			</entry>
 	</feed>
