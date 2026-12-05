@@ -9,7 +9,7 @@
 
 <channel>
 	<title>Krebs on Security</title>
-	<atom:link href="https://krebsonsecurity.com/feed/?" rel="self" type="application/rss+xml" />
+	<atom:link href="https://krebsonsecurity.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://krebsonsecurity.com</link>
 	<description>In-depth security news and investigation</description>
 	<lastBuildDate>Wed, 02 Dec 2026 15:17:48 +0000</lastBuildDate>
@@ -67,7 +67,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 			</item>
@@ -594,9 +594,9 @@
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 19/22 objects using Memcached
-Page Caching using Memcached 
+Object Caching 20/95 objects using Memcached
+Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-04 07:04:17 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-05 00:19:01 by W3 Total Cache
 -->
