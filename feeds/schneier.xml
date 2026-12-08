@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-04T22:03:25Z</updated>
+	<updated>2026-12-08T02:44:33Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,38 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Privacy Violations in LLMs]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" />
+
+		<id>https://www.schneier.com/?p=73055</id>
+		<updated>2026-12-07T12:03:26Z</updated>
+		<published>2026-12-07T12:03:20Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="leaks" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="supply chain" />
+		<summary type="html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p>
+<ul>
+<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
+<li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
+<li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</ul>
+</blockquote>
+<p>Details at the link.</p>
+<p>News <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">article</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html#comments" thr:count="12" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html/feed/atom/" thr:count="12" />
+			<thr:total>12</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -36,9 +68,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="10" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="10" />
-			<thr:total>10</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="14" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="14" />
+			<thr:total>14</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -65,9 +97,9 @@
 <p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="8" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="8" />
-			<thr:total>8</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="9" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="9" />
+			<thr:total>9</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -108,9 +140,9 @@
 <p>EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of &#8220;broken&#8221; than normal people do.) I don&#8217;t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="73" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="73" />
-			<thr:total>73</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="74" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="74" />
+			<thr:total>74</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -236,7 +268,7 @@
 		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html" />
 
 		<id>https://www.schneier.com/?p=73069</id>
-		<updated>2026-12-01T02:01:25Z</updated>
+		<updated>2026-12-08T02:44:33Z</updated>
 		<published>2026-11-30T17:45:16Z</published>
 		<category scheme="https://www.schneier.com/" term="Uncategorized" />
 		<summary type="html"><![CDATA[<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
@@ -250,11 +282,11 @@
 <p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms.</p>
 <p>Two, public-key algorithms are more vulnerable than symmetric algorithms: block and stream ciphers, hash functions. Former Bletchly Park cryptanalyst Ian Cassells once said that &#8220;cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.&#8221; Public-key cryptography has a much higher math-to-muddle ratio&#8212;making those algorithms easier targets for superhuman mathematical research techniques.</p>
 <p>Three: Of those, the new post-quantum lattice-based algorithms are easier targets than algorithms that have been around since the 1970s like RSA and Diffie-Hellman. The security of lattice systems is still a relatively new field of study, unlike factoring and the discrete log problem. Elliptic curve systems are somewhere in the middle.</p>
-<p>Moxie Marlinspike has a good <a href="https://x.com/moxie/status/2127124315019903338?a=8Yk8Ky9sOGhXHAeOQQE&#038;s=20">commentary</a> about why he thinks factoring is not suddenly about to become easy:</p>
-<blockquote><p>I think this is one of the major things that is changing with LLMs. LLMs can draw on knowledge across more specialties than any individual human, so it is possible for LLMs to connect different areas of understanding in order to yield new results. While I am very much not a mathematician, my sense is that this is a part of what is happening with new AI math results: connecting ideas across several previously-specialized areas of math to develop new constructions. </p>
+<p>Moxie Marlinspike has a good <a href="https://x.com/moxie/status/2127124315019903338?a=8Yk8Ky9sOGhXHAeOQQE&amp;s=20">commentary</a> about why he thinks factoring is not suddenly about to become easy:</p>
+<blockquote><p>I think this is one of the major things that is changing with LLMs. LLMs can draw on knowledge across more specialties than any individual human, so it is possible for LLMs to connect different areas of understanding in order to yield new results. While I am very much not a mathematician, my sense is that this is a part of what is happening with new AI math results: connecting ideas across several previously-specialized areas of math to develop new constructions.</p>
 <p>Factoring, however, presents a different research environment. Its basic challenge (recovering the prime factors of a large composite number) is extremely simple to state and very widely understood. It has attracted attention for centuries, and its importance to cryptography has highlighted the incentive to look for shortcuts for decades. To me, this means that it may offer fewer opportunities created by neglected connections between fields, just because it is so much more likely that someone could already conclude &#8220;oh, factoring!&#8221; after an incremental advance in an unrelated specialty.</p></blockquote>
-<p>Four, we&#8217;ve been here before. I wrote <a href="https://www.schneier.com/essays/archives/2018/09/cryptography_after_t.html">this</a> in 2018, in response to fears that quantum-computing will break public-key cryptography. The point still stands:</p>
-<blockquote><p>If that happens, we will face a world without strong public-key cryptography. That would be a huge blow to security and would break a lot of stuff we currently do, but we could adapt. In the 1980s, Kerberos was an all-symmetric authentication and encryption system. More recently, the GSM cellular standard does both authentication and key distribution­at scale­with only symmetric cryptography. Yes, those systems have centralized points of trust and failure, but it’s possible to design other systems that use both secret splitting and secret sharing to minimize that risk. (Imagine that a pair of communicants get a piece of their session key from each of five different key servers.) The ubiquity of communications also makes things easier today. We can use out-of-band protocols where, for example, your phone helps you create a key for your computer. We can use in-person registration for added security, maybe at the store where you buy your smartphone or initialize your Internet service. Advances in hardware may also help to secure keys in this world. I’m not trying to design anything here, only to point out that there are many design possibilities. We know that cryptography is all about trust, and we have a lot more techniques to manage trust than we did in the early years of the Internet. Some important properties like forward secrecy will be blunted and far more complex, but as long as symmetric cryptography still works, we’ll still have security. </p>
+<p>Four, we&#8217;ve been here before. I wrote <a href="https://www.schneier.com/essays/archives/2018/09/cryptography_after_t.html">this</a> in 2018, in response to fears that quantum computing will break public-key cryptography. The point still stands:</p>
+<blockquote><p>If that happens, we will face a world without strong public-key cryptography. That would be a huge blow to security and would break a lot of stuff we currently do, but we could adapt. In the 1980s, Kerberos was an all-symmetric authentication and encryption system. More recently, the GSM cellular standard does both authentication and key distribution­at scale­with only symmetric cryptography. Yes, those systems have centralized points of trust and failure, but it’s possible to design other systems that use both secret splitting and secret sharing to minimize that risk. (Imagine that a pair of communicants get a piece of their session key from each of five different key servers.) The ubiquity of communications also makes things easier today. We can use out-of-band protocols where, for example, your phone helps you create a key for your computer. We can use in-person registration for added security, maybe at the store where you buy your smartphone or initialize your Internet service. Advances in hardware may also help to secure keys in this world. I’m not trying to design anything here, only to point out that there are many design possibilities. We know that cryptography is all about trust, and we have a lot more techniques to manage trust than we did in the early years of the Internet. Some important properties like forward secrecy will be blunted and far more complex, but as long as symmetric cryptography still works, we’ll still have security.</p>
 <p>[&#8230;]</p>
 <p>While there are several mathematical theories that underpin the one-wayness we use in cryptography, proving the validity of those theories is in fact one of the great open problems in computer science. Just as it is possible for a smart cryptographer to find a new trick that makes it easier to break a particular algorithm, we might imagine aliens with sufficient mathematical theory to break all encryption algorithms. To us, today, this is ridiculous. Public-key cryptography is all number theory, and potentially vulnerable to more mathematically inclined aliens. Symmetric cryptography is so much nonlinear muddle, so easy to make more complex, and so easy to increase key length, that this future is unimaginable. Consider an AES variant with a 512-bit block and key size, and 128 rounds. Unless mathematics is fundamentally different than our current understanding, that&#8217;ll be secure until computers are made of something other than matter and occupy something other than space.</p>
 <p>But if the unimaginable happens, that would leave us with cryptography based solely on information theory: one-time pads and their variants. This would be a huge blow to security. One-time pads might be theoretically secure, but in practical terms they are unusable for anything other than specialized niche applications. Today, only crackpots try to build general-use systems based on one-time pads­and cryptographers laugh at them, because they replace algorithm design problems (easy) with key management and physical security problems (much, much harder). In our alien-ridden science-fiction future, we might have nothing else.</p>
@@ -334,44 +366,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="16" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="16" />
 			<thr:total>16</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Recent Outages Have Economic Causes]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html" />
-
-		<id>https://www.schneier.com/?p=73000</id>
-		<updated>2026-11-27T12:02:49Z</updated>
-		<published>2026-11-27T12:02:23Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="cybersecurity" /><category scheme="https://www.schneier.com/" term="economics of security" /><category scheme="https://www.schneier.com/" term="resilience" />
-		<summary type="html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html">We Get the Infrastructure We Pay For</a>.&#8221;</em></p>
-<p>It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at <a href="https://www.the-independent.com/tech/microsoft-outage-why-what-caused-global-outlook-down-b3085576.html">Microsoft</a>, the <a href="https://www.nytimes.com/2026/11/15/us/router-network-faa-airline-ground-stop.html">FAA</a>, a handful of <a href="https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda">banks</a>, <a href="https://www.nbcnews.com/news/us-news/united-airlines-system-outage-rcna609712">United Airlines</a>, an unnamed classified <a href="https://www.reuters.com/technology/highly-classified-us-national-security-communications-network-is-down-cnn-2026-11-17/">NSA network</a>, and <a href="https://www.digitaltrends.com/phones/apple-services-hit-by-widespread-outage-reports-users-flag-problems-with-icloud-app-store-and-apple-pay/">Apple</a>. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none.</p>
-<p>The incidents are unrelated. They&#8217;re not the result of any cyberattack, coordinated or not. And, even more surprising, they don&#8217;t seem to be the result of AI. (We can&#8217;t say anything about the NSA; we&#8217;ll probably never know the details of that one.) It&#8217;s really just a series of unfortunate coincidences...</p>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href="https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html">We Get the Infrastructure We Pay For</a>.&#8221;</em></p>
-<p>It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at <a href="https://www.the-independent.com/tech/microsoft-outage-why-what-caused-global-outlook-down-b3085576.html">Microsoft</a>, the <a href="https://www.nytimes.com/2026/11/15/us/router-network-faa-airline-ground-stop.html">FAA</a>, a handful of <a href="https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda">banks</a>, <a href="https://www.nbcnews.com/news/us-news/united-airlines-system-outage-rcna609712">United Airlines</a>, an unnamed classified <a href="https://www.reuters.com/technology/highly-classified-us-national-security-communications-network-is-down-cnn-2026-11-17/">NSA network</a>, and <a href="https://www.digitaltrends.com/phones/apple-services-hit-by-widespread-outage-reports-users-flag-problems-with-icloud-app-store-and-apple-pay/">Apple</a>. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none.</p>
-<p>The incidents are unrelated. They&#8217;re not the result of any cyberattack, coordinated or not. And, even more surprising, they don&#8217;t seem to be the result of AI. (We can&#8217;t say anything about the NSA; we&#8217;ll probably never know the details of that one.) It&#8217;s really just a series of unfortunate coincidences.</p>
-<p>None of them should surprise, though. Our computerized infrastructure is both vulnerable and fragile.</p>
-<p>Much of it is old and has been incrementally patched and upgraded over the decades. A surprising amount of it is maintained by hobbyists, without any recompense. There often aren&#8217;t good backup systems. And more and more of it is centralized, meaning that individual failures have cascading consequences across many different aspects of our lives and society.</p>
-<p>A lot of our tech infrastructure just barely works. And when it fails, it can fail badly. It&#8217;s the very opposite of resilience.</p>
-<p>There are a lot of technological reasons why this is true, but they are all downstream from the economic ones. The technologies we rely on are built and maintained within our economic system&#8212;and that&#8217;s where the core problems lie.</p>
-<p>Security, safety, resilience, redundancy and recoverability are all essential parts of reliable technology, but they are all costs. More importantly, they are costs that don&#8217;t generate near-term profits.</p>
-<p>Modern shareholder capitalism, and private equity in particular, prioritizes near-term profits over everything else. This squeezes all apparent inefficiencies&#8212;and, additionally, all other positive intangibles&#8212;out of a company in pursuit of those profits.</p>
-<p>Market competition, essential for the forces that nudge companies to provide better services, is another perceived inefficiency. Monopolization removes it in pursuit of near-term profits.</p>
-<p>From the perspective of a quarterly budget, spending on reliability measures is an inefficiency. They&#8217;re expenses that don&#8217;t generate revenue. They feel wasteful  until something bad happens.</p>
-<p>But, if you&#8217;re lucky, you can push the costs of failure on to society, further increasing profits. So, we get stranded in airports when planes don&#8217;t fly, or have to deal with the fallout when we can&#8217;t withdraw money from our bank accounts.</p>
-<p>The effects of those economic pressures are brittle systems, with single points of failure and cascading failure modes. They&#8217;re more susceptible to cyberattack&#8212;both human and AI-fueled&#8212;and more susceptible to random mistakes.</p>
-<p>The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.</p>
-<p>Upgrading our computerized systems, increasing their reliability, removing single points of failure, and making them more resilient are all technical problems. But they won&#8217;t happen until we fix the political and economic ones.</p>
-<p>We need to change the economic incentives that make it profitable to operate these systems just at the edge of functionality, and to push the costs of failure on to all of us. Fixing that requires regulation&#8212;with enforcement and meaningful fines&#8212;and stringent antitrust enforcement.</p>
-<p>But while that&#8217;s all easy to say, it&#8217;s much harder to <a href="https://www.thenation.com/article/politics/make-america-function-again/">implement</a>&#8212;especially in the US where monied interests have such a tight hold on the legislative agenda. Until this changes, we should expect lots more of these sorts of failures in the future.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html#comments" thr:count="18" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html/feed/atom/" thr:count="18" />
-			<thr:total>18</thr:total>
 			</entry>
 	</feed>
