@@ -12,7 +12,7 @@
 	<atom:link href="https://krebsonsecurity.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://krebsonsecurity.com</link>
 	<description>In-depth security news and investigation</description>
-	<lastBuildDate>Wed, 02 Dec 2026 15:17:48 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 03:22:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,49 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.9</generator>
 	<item>
+		<title>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
+		<link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
+					<comments>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/#comments</comments>
+		
+		<dc:creator><![CDATA[BrianKrebs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:42:14 +0000</pubDate>
+				<category><![CDATA[Latest Warnings]]></category>
+		<category><![CDATA[The Coming Storm]]></category>
+		<category><![CDATA[Time to Patch]]></category>
+		<category><![CDATA[Chris Goettl]]></category>
+		<category><![CDATA[CVE-2026-139934]]></category>
+		<category><![CDATA[CVE-2026-145693]]></category>
+		<category><![CDATA[CVE-2026-145705]]></category>
+		<category><![CDATA[CVE-2026-42897]]></category>
+		<category><![CDATA[iisbleed]]></category>
+		<category><![CDATA[Ivanti]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[Patch Tuesday December 2026]]></category>
+		<category><![CDATA[sans internet storm center]]></category>
+		<category><![CDATA[Satnam Narang]]></category>
+		<category><![CDATA[Tenable]]></category>
+		<guid isPermaLink="false">https://krebsonsecurity.com/?p=74762</guid>
+
+					<description><![CDATA[Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.]]></description>
+										<content:encoded><![CDATA[<p><strong>Microsoft</strong> today released updates to plug more than 1,300 security holes in <strong>Windows</strong> and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in <strong>Outlook Web Access</strong> to read or send email from vulnerable <strong>Exchange Server</strong> mailboxes.</p>
+<div id="attachment_74767" style="width: 760px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-74767" class=" wp-image-74767" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png" alt="" width="750" height="557" /><p id="caption-attachment-74767" class="wp-caption-text">Shutterstock.com: @awstoys.</p></div>
+<p>The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated &#8220;critical,&#8221; meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from users.</p>
+<p>Microsoft disclosed on Sunday, December 6 that attackers are exploiting a cross-site scripting bug in Outlook Web Access (<a href="https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693" target="_blank" rel="noopener">CVE-2026-145693</a>). <strong>Adam Barnett</strong> at <strong>Rapid7</strong> said an attacker could exploit the flaw by sending an email with a malicious script to an Exchange Server, hoping that a user will then view the email using Outlook on the Web (OWA). Once the malicious email is viewed, the attacker can read or send mail as the victim.<span id="more-74762"></span></p>
+<p><strong>Chris Goettl</strong>, vice president of product management at <strong>Ivanti</strong>, said Microsoft has re-enabled the temporary mitigation it used for a previous Exchange zero-day in July (<a href="https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-42897" target="_blank" rel="noopener">CVE-2026-42897</a>) and has given no date for a permanent fix. He noted that Microsoft&#8217;s mitigation has known side effects: printing calendars from Outlook Web Access stops working, inline images may not display, published calendars may return an HTTP 500 error, and the OWACalendar.Proxy health check may show as unhealthy.</p>
+<p>&#8220;The catch [is] admins were told to remove that mitigation after July’s update, and a mitigation that was blocked won’t come back on its own,&#8221; Goettl said. &#8220;The first job is checking each server’s mitigation status. Exchange Server 2016 and 2019 won’t get a fix at all, and Microsoft’s advice is to consider them permanently vulnerable.&#8221;</p>
+<p>Another catch this month is <a href="https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-139934" target="_blank" rel="noopener">CVE-2026-139934</a>, an <strong>Azure API Management</strong> vulnerability that earned a 9.8 CVSS (severity) scale and was being actively exploited. Microsoft has issued a fix for the flaw, but attackers have used it to steal API credentials, and those will require rotating for affected organizations.</p>
+<p>Microsoft credits advancements in artificial intelligence for a recent spate of massive Patch Tuesdays, with what used to be a yearly record becoming the average monthly patch count.</p>
+<p>&#8220;If the rate of the last few months of this year continues (~1,269 CVEs per month), 2027 is likely to see anywhere between 12,000 to 15,000 CVEs patched,&#8221; wrote <strong>Satnam Narang</strong>, senior staff researcher engineer at <strong>Tenable,</strong> noting that the total number of known exploited vulnerabilities is comparatively low. &#8220;While we are certainly floored by the sheer number of CVEs patched each month, the actual number of CVEs that impact most organizations remains smaller by comparison.&#8221;</p>
+<p>The <strong>SANS Internet Storm Center</strong> calls attention to <a href="https://isc.sans.edu/vuln.html?cve=2026-145705" target="_blank" rel="noopener">CVE-2026-145705</a>, a patch for the so-called &#8220;<strong>iisbleed</strong>&#8221; vulnerability that makes it simple to obtain secrets like web.config from Microsoft IIS servers. For anyone interested, SANS has <a href="https://isc.sans.edu/forums/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588/" target="_blank" rel="noopener">a clickable list</a> of all Microsoft updates released today, indexed by severity.</p>
+<p>As always, please don&#8217;t neglect to back up your system and or data (ideally, <em>before</em> installing 1,300+ patches), and please leave a note in the comments about any difficulties applying updates from December&#8217;s Patch Tuesday.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Lawmakers Probe Data Security at ID Verification Firms</title>
 		<link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
 					<comments>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/#comments</comments>
@@ -41,7 +84,7 @@
 
 					<description><![CDATA[Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.]]></description>
 										<content:encoded><![CDATA[<p>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at <strong>IDScan.net</strong> that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.</p>
-<div id="attachment_74738" style="width: 719px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-74738" class=" wp-image-74738" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png" alt="" width="709" height="847" /><p id="caption-attachment-74738" class="wp-caption-text">A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).</p></div>
+<div id="attachment_74738" style="width: 719px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-74738" class=" wp-image-74738" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png" alt="" width="709" height="847" /><p id="caption-attachment-74738" class="wp-caption-text">A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).</p></div>
 <p>In <a href="https://www.schatz.senate.gov/imo/media/doc/nexus_breach_letter.pdf" target="_blank" rel="noopener">a letter</a> (PDF) sent last week to IDScan.net, <strong>Clear Secure</strong>, <strong>Intellicheck</strong>, <strong>ID.me </strong>and <strong>Persona Identities</strong>, a bipartisan group of legislators from both houses of Congress quizzed executives on their data security, sharing and retention practices.</p>
 <p>&#8220;This breach&#8217;s scale warrants additional attention to the data-handling practices of companies like yours,&#8221; the letter reads, referencing our breaking report on the IDScan.net breach. &#8220;Companies like yours should reduce these risks by employing zero-trust architectures, proactively examining vulnerabilities in their systems, and minimizing overall data exposure through limited retention, collection, and sharing of PII where possible.”</p>
 <p>On September 1, 2026, KrebsOnSecurity broke the news that a breach at IDscan.net was <a href="https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/" target="_blank" rel="noopener">powering a new identity theft service</a> on the darknet dubbed &#8220;<strong>Nexus</strong>&#8221; that sold digital scans of identity documents on more than 170 million people in North America (Nexus went offline without explanation shortly after that story). Among the records for sale included drivers license scans for high-ranking U.S. government officials such as <strong>Defense Secretary Pete Hegseth</strong> and the assistant director of the FBI.</p>
@@ -50,7 +93,7 @@
 <p>After interviewing nearly a dozen friends and family members whose license scans were also for sale at Nexus, it was clear the images were being siphoned in real time from IDscan.net, an identity verification company in Louisiana whose technology performs more than 21 million verifications monthly.</p>
 <p>That report prompted the FBI to announce it had launched an investigation into the incident, and caused IDscan.net <a href="https://idscan.net/notification-data-security-incident/" target="_blank" rel="noopener">to admit</a> several days later that &#8220;an unauthorized third party gained access to a portion of our cloud environment between April 4, 2026, and September 2, 2026.&#8221;</p>
 <p>Many of the questions lawmakers asked IDscan.net can be answered by reading the company&#8217;s <a href="https://support.idscan.net/veriscan-cloud-portal/data-collection-and-retention" target="_blank" rel="noopener">published documentation</a>, which states that &#8220;the default setting for new customers is to retain all records in our secure cloud,&#8221; and that this setting cannot be changed in the Basic tier.<span id="more-74306"></span></p>
-<div id="attachment_74739" style="width: 760px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-74739" class=" wp-image-74739" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation.png" alt="" width="750" height="671" srcset="https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation.png 961w, https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation-768x687.png 768w, https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation-782x700.png 782w" sizes="(max-width: 750px) 100vw, 750px" /><p id="caption-attachment-74739" class="wp-caption-text">Image: idscan.net/veriscan-cloud-portal/data-collection-and-retention.</p></div>
+<div id="attachment_74739" style="width: 760px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-74739" class=" wp-image-74739" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation.png" alt="" width="750" height="671" srcset="https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation.png 961w, https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation-768x687.png 768w, https://krebsonsecurity.com/wp-content/uploads/2026/12/idscan-documentation-782x700.png 782w" sizes="(max-width: 750px) 100vw, 750px" /><p id="caption-attachment-74739" class="wp-caption-text">Image: idscan.net/veriscan-cloud-portal/data-collection-and-retention.</p></div>
 <p>The ability to limit how long scanned images are retained is only available in the company&#8217;s more expensive Premium, Enterprise and ID Authentication tiers, which can be set to periodically erase scanned license data and even tokenize the information so that <a href="https://idscan.net/veriscan-age-verification-visitor-management-software/" target="_blank" rel="noopener">zero information is stored from each scanned ID</a>.</p>
 <p>IDScan.net did not respond to requests for comment on this story.</p>
 <p><strong>Craig Allen Keefner</strong> is an analyst with <strong>The Industry Group</strong> (TIG), which tracks vendors offering ID scanning and identity verification products and services. Keefner said the IDScan.net exposure is not a story about one badly run company.</p>
@@ -67,7 +110,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/feed/</wfw:commentRss>
-			<slash:comments>27</slash:comments>
+			<slash:comments>29</slash:comments>
 		
 		
 			</item>
@@ -539,64 +582,15 @@
 		
 		
 			</item>
-		<item>
-		<title>U.K. Sanctions Cryptomus for RU Money Laundering</title>
-		<link>https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/</link>
-					<comments>https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/#comments</comments>
-		
-		<dc:creator><![CDATA[BrianKrebs]]></dc:creator>
-		<pubDate>Wed, 14 Oct 2026 14:22:49 +0000</pubDate>
-				<category><![CDATA[A Little Sunshine]]></category>
-		<category><![CDATA[Ne'er-Do-Well News]]></category>
-		<category><![CDATA[Russia's War on Ukraine]]></category>
-		<category><![CDATA[Web Fraud 2.0]]></category>
-		<category><![CDATA[Certa Payments]]></category>
-		<category><![CDATA[Chainalysis]]></category>
-		<category><![CDATA[Cryptomus]]></category>
-		<category><![CDATA[Heleket]]></category>
-		<category><![CDATA[Richard Sanders]]></category>
-		<category><![CDATA[TokenSpot]]></category>
-		<category><![CDATA[TRM Labs]]></category>
-		<category><![CDATA[Tsunami Payments]]></category>
-		<category><![CDATA[VexPay]]></category>
-		<category><![CDATA[WS Management and Advisory Corporation]]></category>
-		<category><![CDATA[Xeltox Enterprises]]></category>
-		<guid isPermaLink="false">https://krebsonsecurity.com/?p=74435</guid>
-
-					<description><![CDATA[The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.]]></description>
-										<content:encoded><![CDATA[<p>The United Kingdom has issued economic sanctions against <strong>Cryptomus</strong>, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.</p>
-<div id="attachment_74482" style="width: 758px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-74482" class=" wp-image-74482" src="https://krebsonsecurity.com/wp-content/uploads/2026/10/heleketsupportbot.png" alt="" width="748" height="378" srcset="https://krebsonsecurity.com/wp-content/uploads/2026/10/heleketsupportbot.png 807w, https://krebsonsecurity.com/wp-content/uploads/2026/10/heleketsupportbot-768x388.png 768w, https://krebsonsecurity.com/wp-content/uploads/2026/10/heleketsupportbot-782x395.png 782w" sizes="(max-width: 748px) 100vw, 748px" /><p id="caption-attachment-74482" class="wp-caption-text">Heleket&#8217;s support agent on Telegram claims, despite all evidence to the contrary, that it is not affiliated with Cryptomus. Image: Richard Sanders.</p></div>
-<p>On October 8, the U.K. <a href="https://assets.publishing.service.gov.uk/media/6ac767c6e8ef5609e7c93369/Sanctions_Notice__Russia__8_October_2026.pdf" target="_blank" rel="noopener">issued sanctions</a> (PDF) against Cryptomus &#8212; previously known as <strong>Certa Payments</strong> and <strong>Xeltox Enterprises</strong> &#8212; for processing payments that benefit the Russian government and its financial institutions. The sanctions freeze any Cryptomus assets at U.K. banks, and bar British companies from offering it any business, virtual or otherwise. Also targeted in these sanctions were the virtual payment platforms <strong>VexPay</strong>, <strong>TokenSpot</strong>, and the <strong>Tsunami Payments service</strong>.</p>
-<p>As explained in our December 2024 investigation, &#8220;<a href="https://krebsonsecurity.com/2024/12/how-cryptocurrency-turns-to-cash-in-russian-banks/" target="_blank" rel="noopener">How Cryptocurrency Turns to Cash in Russian Banks</a>,&#8221; Cryptomus has been a key payment processor for dozens of Russian cryptocurrency exchanges and websites hawking cybercrime services. The company has changed its name several times since emerging in 2022, most recently to &#8220;<strong>Heleket</strong>&#8221; last year after Canada levied <a href="https://krebsonsecurity.com/2025/10/canada-fines-cybercrime-friendly-cryptomus-176m/" target="_blank" rel="noopener">a record CAD $176 million fine</a> against the platform for anti-money laundering violations.</p>
-<p>The blockchain data-crunching firm <strong>Chainalysis</strong> said the U.K. sanctions target the broader infrastructure supporting Russia&#8217;s wartime economy.</p>
-<p>&#8220;Cryptomus and Heleket have emerged as major payment hubs for illicit activity,&#8221; Chainalysis <a href="https://www.chainalysis.com/blog/uk-sanctions-cryptomus-heleket-tokenspot/" target="_blank" rel="noopener">wrote</a> in an October 8 blog post. &#8220;Together, these services received more illicit funds across tracked categories than the mixers in our dataset and the number of illicit counterparties surged to more than 900 in a single month in late 2025.&#8221;</p>
-<div id="attachment_74472" style="width: 759px" class="wp-caption aligncenter"><a href="https://krebsonsecurity.com/wp-content/uploads/2026/10/cryptomus-bot-down.png" target="_blank" rel="noopener"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-74472" class="wp-image-74472" src="https://krebsonsecurity.com/wp-content/uploads/2026/10/cryptomus-bot-down.png" alt="" width="749" height="538" srcset="https://krebsonsecurity.com/wp-content/uploads/2026/10/cryptomus-bot-down.png 807w, https://krebsonsecurity.com/wp-content/uploads/2026/10/cryptomus-bot-down-768x552.png 768w, https://krebsonsecurity.com/wp-content/uploads/2026/10/cryptomus-bot-down-782x562.png 782w" sizes="(max-width: 749px) 100vw, 749px" /></a><p id="caption-attachment-74472" class="wp-caption-text">The Cryptomus support bot on Telegram, responding on Oct. 8 to an inquiry by saying the platform was suddenly unable to process transactions.</p></div>
-<p>In April 2026, the blockchain analysis firm <strong>TRM Labs</strong> <a href="https://www.trmlabs.com/resources/intel-library/cryptomus" target="_blank" rel="noopener">found</a> Cryptomus had processed more than $7 billion in transactions since its inception in 2022, including transactions associated with child sexual abuse material vendors, terrorist financing networks, and human trafficking operations.</p>
-<p>TRM noted that Cryptomus&#8217;s transaction volume cratered after the platform instituted new &#8220;know your customer&#8221; or KYC rules, and that the cryptocurrency platform responded to the Canadian fines by launching Heleket as a parallel service that continued to offer no-KYC payment processing.<span id="more-74435"></span></p>
-<p><strong>Richard Sanders</strong> is a blockchain analyst and investigator who spent months mapping out Cryptomus&#8217;s payment infrastructure and transacting with its customers. Sanders said the U.K. sanctions on Cryptomus are important because Canada&#8217;s fine against the platform was ultimately unenforceable and uncollectible.</p>
-<p>&#8220;A fine doesn&#8217;t stop a cryptocurrency payment processor from processing payments,&#8221; Sanders <a href="https://lnkd.in/p/e4EkbB-x" target="_blank" rel="noopener">wrote on LinkedIn</a>. &#8220;Sanctions kill the operation. The distinction matters.&#8221;</p>
-<p>As our 2024 investigation noted, Cryptomus shared a Vancouver address with dozens of other foreign currency dealers and money transfer businesses &#8212; none of which appeared to be physically located there. Following the CAD $176 million fine for alleged money laundering violations, Cryptomus appealed the penalty, launched Heleket as a parallel service, and kept on processing large volumes of sketchy transactions, Sanders said.</p>
-<p>Sanders said the sanctions also are notable because they are the first known instance of a &#8220;Five Eyes&#8221; country (referring to the Australia, Canada, New Zealand, the U.K. and the U.S.) sanctioning a cryptocurrency operation incorporated in another Five Eyes jurisdiction.</p>
-<p>Where do entities like Cryptomus and Heleket derive their authority to offer international financial services? The answer appears to involve fake financial institutions overseen by a phony regulatory body positioned in a country that is not widely recognized as a sovereign nation.</p>
-<p>Our 2024 investigation found the sole shareholder of Cryptomus&#8217;s parent company Certa Payments was a 25-year-old Ukrainian woman who also headed several other firms, including the <strong>WS Management and Advisory Corporation</strong>, which bills itself as the regulatory body that exclusively oversees licenses for cryptocurrency, foreign exchange and online gaming businesses incorporated in the disputed region in northwest Africa known as the <strong>Western Sahara</strong>.</p>
-<p>That entity&#8217;s website &#8212; crasadr.com &#8212; says it assists applicants with bank setup and formation, online gaming licenses, and the creation and licensing of foreign exchange brokers. One of Certa Payments’ former sites — certa[.]website — also shared a server with 12 other domains, including rasd-state[.]ws, a website for the Central Reserve Authority of the Western Sahara.</p>
-<div id="attachment_69802" style="width: 760px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-69802" class=" wp-image-69802" src="https://krebsonsecurity.com/wp-content/uploads/2024/12/crasadr-com.png" alt="" width="750" height="424" srcset="https://krebsonsecurity.com/wp-content/uploads/2024/12/crasadr-com.png 1490w, https://krebsonsecurity.com/wp-content/uploads/2024/12/crasadr-com-768x435.png 768w, https://krebsonsecurity.com/wp-content/uploads/2024/12/crasadr-com-782x442.png 782w" sizes="(max-width: 750px) 100vw, 750px" /><p id="caption-attachment-69802" class="wp-caption-text">The website crasadr dot com, the official website of the Central Reserve Authority of Western Sahara, which lists the entities awarded licenses for cryptocurrencies, gaming and foreign exchange services.</p></div>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 20/20 objects using Memcached
+Object Caching 18/63 objects using Memcached
 Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-08 04:06:10 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-09 03:32:50 by W3 Total Cache
 -->
