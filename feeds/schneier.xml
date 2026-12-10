@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-08T12:08:25Z</updated>
+	<updated>2026-12-10T12:04:26Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,79 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Character.ai Wants to Sell Its Personal Data]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" />
+
+		<id>https://www.schneier.com/?p=73063</id>
+		<updated>2026-12-10T12:04:26Z</updated>
+		<published>2026-12-10T12:03:43Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="chatbots" /><category scheme="https://www.schneier.com/" term="privacy" />
+		<summary type="html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="0" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="0" />
+			<thr:total>0</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html" />
+
+		<id>https://www.schneier.com/?p=73119</id>
+		<updated>2026-12-09T12:03:33Z</updated>
+		<published>2026-12-09T12:03:32Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week.</p>
+<p>This sounds alarming, but&#8212;as a cryptographer&#8212;I want you to know that it&#8217;s not. Cryptanalytic advances happen all the time, and cryptographers design algorithms anticipating that computers will get faster and that cryptanalysis will get better, and that exceptionally clever people will spend considerable portions of their lives trying to break them.</p>
+<p>We welcome that, even from AI. Every improvement in cryptanalysis informs how we design the next generation of cryptographic systems. AI is increasing the pace. In response, we need to increase the pace with which we deploy these advances. We know what to do; actually doing it is what&#8217;s hard.</p>
+<p>Cryptographers are a careful bunch. We overengineer our algorithms. And by this, I mean we regularly say things like: &#8220;It&#8217;ll take four times the age of the universe&#8221; for an attacker to reverse this financial transaction. Or: &#8220;It requires more atoms than there are in the universe&#8221; to build a computer that makes an attack feasible. I&#8217;m not exaggerating; these are real safety margins.</p>
+<p>When cryptographers talk about something being broken, we have a rather peculiar definition of the word. It sounds bad, but to us, it&#8217;s not. When someone discovers an attack that, say, requires a computer that&#8217;s only the size of the planet and takes one-tenth the age of the universe, we consider that a significant cryptographic break. It&#8217;s not enabling anyone to read your emails, empty your bank account, or impersonate you on WhatsApp, but it means the mathematics have moved forward&#8212;and we use that knowledge to improve the next algorithms we design.</p>
+<p>An example is Anthropic&#8217;s recent cryptanalytic <a href="https://x.com/AnthropicAI/status/2127538548119339339">result</a> against a lattice-based algorithm.</p>
+<p>Lattice algorithms aren&#8217;t new, but they have resurged in the last decade because we&#8217;re trying to design algorithms that are secure against a still nonexistent quantum computer. Anthropic&#8217;s theoretical attack requires a computer we don&#8217;t know how to build, at a size that would be impossible to build&#8212;and is slower than existing attacks. Even so, it advances the science, meaning cryptographers can design better algorithms in the future.</p>
+<p>Another reason we err on the side of caution is that we always assume that someone else got there first. Cryptography is inherently adversarial, with much of it happening in secret. When academics discover a new attack, we have no way of knowing that it hasn&#8217;t already been discovered by NSA mathematicians, or their counterparts in Russia, China or another secret spy organization around the world.</p>
+<p>That may be the case with a new AI-discovered attack against elliptic-curve algorithms.</p>
+<p>These algorithms are in wide usage, and underpin the security of things such as internet communications and blockchains. We <a href="https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470">don&#8217;t know</a> the details of what the AI discovered, but there&#8217;s <a href="https://www.linkedin.com/feed/update/urn:li:activity:7534562438206275584/">evidence</a> that the NSA knew about this type of attack a decade ago. And that the attack isn&#8217;t practical enough to subvert any real-world security&#8212;yet. Still, it&#8217;s why many applications use encryption whose keys are larger than the ones the NSA is sounding the alarm about.</p>
+<p>Any new mathematics of attack also becomes a mathematics of defense. Cryptographers are constantly learning from breakthroughs in cryptanalysis to improve algorithm design. AI-fueled discoveries can help us design new cryptography. Or maybe AI systems will develop new algorithms with our help.</p>
+<p>This is what excites me the most about AI-assisted advances in cryptography&#8212;we&#8217;re going to learn a lot.</p>
+<p>Right now, it&#8217;s impossible to prove mathematically that an algorithm is secure. All we can say is: &#8220;A lot of really smart people have tried, over a long period of time, and none of us can break it.&#8221; This is why we prefer older and public&#8212;well-studied&#8212;algorithms over something new or secret. And another reason why AIs in this space will help security in the long run.</p>
+<p>Because cryptographers are so careful, the math is almost never the weakest part of any system. We&#8217;re much better at designing secure cryptographic algorithms than we are at writing secure software, or building secure networks, or convincing people to behave securely. AI&#8217;s advances in hacking are much more dangerous to real-world security than its advances in cryptanalysis.</p>
+<p>Sometimes, though, we still have to update our systems with new cryptography. This also isn&#8217;t new; the cryptographic community has done it repeatedly in previous decades with new cryptographic algorithms.</p>
+<p>The DES algorithm from the 1970s was replaced with algorithms such as Idea in the 1990s and then AES in the 2000s. We updated our hash functions over the decades, from MD4 to MD5 to SHA, SHA-1, and SHA-256. We increased the parameter sizes of our public-key algorithms such as RSA and Diffie-Hellman, and also elliptic-curve systems. We have post-quantum cryptography standards: algorithms we believe are secure against a quantum computer, something that only exists today as a toy prototype in a few research labs.</p>
+<p>Because we prioritize caution, we like to make these transitions before it&#8217;s a crisis.</p>
+<p>We&#8217;re not great at it. Cryptography is embedded deep into the systems we use every day. It&#8217;s in our phones and computers. It secures interbank transfer systems and consumer purchasing. It protects everything. When we had to switch hash functions from MD5 to SHA in the late 1990s, it took companies like Microsoft a decade to do it.</p>
+<p>That isn&#8217;t going to cut it any more. It&#8217;s heartening to see both Google and Mozilla <a href="https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/">announce</a> that they are updating their algorithms quickly.</p>
+<p><a href="https://cybernews.com/ai-news/openai-anthropic-encryption-research/">Pauses</a> on cryptoanalytic research by the frontier AI companies are not a solution. Smaller, open-source models are just a few months behind the state of the art. A few days ago, MiniMax, an AI lab based in Shanghai that makes its models free for anyone to download and use, released a <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">report</a> describing several new AI-discovered cryptanalytic attacks. If there is new math to be discovered by AI, it will be&#8212;and soon.</p>
+<p>What cryptographic researchers have been agitating for for decades is crypto agility: the ability to update our cryptographic algorithms as easily as we patch our computers.</p>
+<p>This is not a cryptography problem; it&#8217;s an infrastructure problem. Fixing it all is hard, but it&#8217;s something we need to get better at as the pace of cryptographic breakthrough increases. And it&#8217;s something that will help secure our systems, whether those breakthroughs are due to a quantum computer, an AI, or a brilliant graduate student.</p>
+<p>If this is alarming, it&#8217;s in the same way that climate change is alarming. It&#8217;s very unlikely to kill us tomorrow, but waiting decades is nearly certain to be catastrophic.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -35,9 +108,9 @@
 <p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="24" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="24" />
-			<thr:total>24</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="29" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="29" />
+			<thr:total>29</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -93,9 +166,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="15" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="15" />
-			<thr:total>15</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="18" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="18" />
+			<thr:total>18</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -165,9 +238,9 @@
 <p>EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of &#8220;broken&#8221; than normal people do.) I don&#8217;t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="79" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="79" />
-			<thr:total>79</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="82" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="82" />
+			<thr:total>82</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -283,87 +356,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html#comments" thr:count="16" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html/feed/atom/" thr:count="16" />
 			<thr:total>16</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Will AI Break Cryptography This Week?]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html" />
-
-		<id>https://www.schneier.com/?p=73069</id>
-		<updated>2026-12-08T02:44:33Z</updated>
-		<published>2026-11-30T17:45:16Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" />
-		<summary type="html"><![CDATA[<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
-<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.</p>
-<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
-<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...</p>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"><![CDATA[<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
-<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.</p>
-<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
-<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms.</p>
-<p>Two, public-key algorithms are more vulnerable than symmetric algorithms: block and stream ciphers, hash functions. Former Bletchly Park cryptanalyst Ian Cassells once said that &#8220;cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.&#8221; Public-key cryptography has a much higher math-to-muddle ratio&#8212;making those algorithms easier targets for superhuman mathematical research techniques.</p>
-<p>Three: Of those, the new post-quantum lattice-based algorithms are easier targets than algorithms that have been around since the 1970s like RSA and Diffie-Hellman. The security of lattice systems is still a relatively new field of study, unlike factoring and the discrete log problem. Elliptic curve systems are somewhere in the middle.</p>
-<p>Moxie Marlinspike has a good <a href="https://x.com/moxie/status/2127124315019903338?a=8Yk8Ky9sOGhXHAeOQQE&amp;s=20">commentary</a> about why he thinks factoring is not suddenly about to become easy:</p>
-<blockquote><p>I think this is one of the major things that is changing with LLMs. LLMs can draw on knowledge across more specialties than any individual human, so it is possible for LLMs to connect different areas of understanding in order to yield new results. While I am very much not a mathematician, my sense is that this is a part of what is happening with new AI math results: connecting ideas across several previously-specialized areas of math to develop new constructions.</p>
-<p>Factoring, however, presents a different research environment. Its basic challenge (recovering the prime factors of a large composite number) is extremely simple to state and very widely understood. It has attracted attention for centuries, and its importance to cryptography has highlighted the incentive to look for shortcuts for decades. To me, this means that it may offer fewer opportunities created by neglected connections between fields, just because it is so much more likely that someone could already conclude &#8220;oh, factoring!&#8221; after an incremental advance in an unrelated specialty.</p></blockquote>
-<p>Four, we&#8217;ve been here before. I wrote <a href="https://www.schneier.com/essays/archives/2018/09/cryptography_after_t.html">this</a> in 2018, in response to fears that quantum computing will break public-key cryptography. The point still stands:</p>
-<blockquote><p>If that happens, we will face a world without strong public-key cryptography. That would be a huge blow to security and would break a lot of stuff we currently do, but we could adapt. In the 1980s, Kerberos was an all-symmetric authentication and encryption system. More recently, the GSM cellular standard does both authentication and key distribution­at scale­with only symmetric cryptography. Yes, those systems have centralized points of trust and failure, but it’s possible to design other systems that use both secret splitting and secret sharing to minimize that risk. (Imagine that a pair of communicants get a piece of their session key from each of five different key servers.) The ubiquity of communications also makes things easier today. We can use out-of-band protocols where, for example, your phone helps you create a key for your computer. We can use in-person registration for added security, maybe at the store where you buy your smartphone or initialize your Internet service. Advances in hardware may also help to secure keys in this world. I’m not trying to design anything here, only to point out that there are many design possibilities. We know that cryptography is all about trust, and we have a lot more techniques to manage trust than we did in the early years of the Internet. Some important properties like forward secrecy will be blunted and far more complex, but as long as symmetric cryptography still works, we’ll still have security.</p>
-<p>[&#8230;]</p>
-<p>While there are several mathematical theories that underpin the one-wayness we use in cryptography, proving the validity of those theories is in fact one of the great open problems in computer science. Just as it is possible for a smart cryptographer to find a new trick that makes it easier to break a particular algorithm, we might imagine aliens with sufficient mathematical theory to break all encryption algorithms. To us, today, this is ridiculous. Public-key cryptography is all number theory, and potentially vulnerable to more mathematically inclined aliens. Symmetric cryptography is so much nonlinear muddle, so easy to make more complex, and so easy to increase key length, that this future is unimaginable. Consider an AES variant with a 512-bit block and key size, and 128 rounds. Unless mathematics is fundamentally different than our current understanding, that&#8217;ll be secure until computers are made of something other than matter and occupy something other than space.</p>
-<p>But if the unimaginable happens, that would leave us with cryptography based solely on information theory: one-time pads and their variants. This would be a huge blow to security. One-time pads might be theoretically secure, but in practical terms they are unusable for anything other than specialized niche applications. Today, only crackpots try to build general-use systems based on one-time pads­and cryptographers laugh at them, because they replace algorithm design problems (easy) with key management and physical security problems (much, much harder). In our alien-ridden science-fiction future, we might have nothing else.</p>
-<p>Against these godlike aliens, cryptography will be the only technology we can be sure of. Our nukes might refuse to detonate and our fighter jets might fall out of the sky, but we will still be able to communicate securely using one-time pads. There’s an optimism in that.</p></blockquote>
-<p>EDITED TO ADD: <a href="https://cirgrgrgrgrgrg.org/">This</a> is amusing.</p>
-<p>EDITED TO ADD: <a href="https://x.com/kaepora/status/2127356379153211694?s=46">More</a>:</p>
-<blockquote><p>I&#8217;ve obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.</p>
-<p>Yes, there is a result. Yes, it&#8217;s very significant.</p>
-<p>[&#8230;]</p>
-<p>But yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.</p>
-<p>I will say that the result does not concern RSA; I think it&#8217;s okay to defuse that rumor since it was silly to begin with.</p></blockquote>
-<p>EDITED TO ADD: <a href="https://x.com/AndrewCurran_/status/2127127873802911864">More</a> possible info, also pointing at lattice systems:</p>
-<blockquote><p>Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop &#8211; convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on &#8216;Responsible (Non)Disclosure.&#8217; On Day 2 at noon, the schedule listed a thirty-minute panel titled &#8216;Understanding the Anthropic results.&#8217; That line has now been scrubbed and simply reads &#8216;Discussion.&#8217; I will post screenshots below.</p>
-<p>[&#8230;]</p>
-<p>Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: &#8216;Forthcoming statement.&#8217; Every single academic organizer, host, and speaker named on the MIT workshop schedule &#8211; 14 of 14 &#8211; is a founding member of this new group.</p></blockquote>
-<p>More evidence&#8212;if you can even call it that&#8212;that this is related to lattice-based cryptosystems, perhaps even the ones that are current NIST standards. This is a good thing; we need a lot more cryptanalysis of those systems.</p>
-<p>The defense here is the same whether we&#8217;re talking about quantum computers, advanced AI mathematicians, or very smart humans: crypto agility. We need systems that are easily able to swap in new cryptographic algorithms. This requirement hasn&#8217;t changed in decades.</p>
-<p>EDITED TO ADD: <i>The Guardian</i> is <a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers">reporting</a> that Anthropic has a cryptanalytic result against ML-KEM, a lattice-based algorithm that is a NIST post-quantum encryption standard. Also, that the attack requires a quantum computer. We don&#8217;t have one of those in anything but toy versions yet.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html#comments" thr:count="27" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html/feed/atom/" thr:count="27" />
-			<thr:total>27</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Reclaiming AI for the Public Good]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" />
-
-		<id>https://www.schneier.com/?p=73022</id>
-		<updated>2026-11-30T12:03:55Z</updated>
-		<published>2026-11-30T12:03:29Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="democracy" /><category scheme="https://www.schneier.com/" term="LLM" />
-		<summary type="html"><![CDATA[<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
-<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
-<p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither good nor bad; nor is it neutral.&#34; This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
-<p>In my book &#34;<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy...</a></p>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"><![CDATA[<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
-<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
-<p>In 1985, historian Melvin Kranzberg famously wrote that &quot;Technology is neither good nor bad; nor is it neutral.&quot; This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
-<p>In my book &quot;<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy</a>,&quot; my co-author and I discuss many ways AI can support human agency in democracy. It could make it easier for more people to run for office. It could help legislators write laws and reduce their dependency on lobbyists. It could make the government&#8217;s enforcement of regulations fairer and more just. It could streamline the court system, giving people greater access to justice. And it could help people organize, deliberate, and reach consensus on political issues. There are real-world examples of all of these things happening right now in countries all around the world.</p>
-<p>I could write an equally detailed description of how AI could diminish democracy and support authoritarianism. Or how it could empower or disempower people at work, or in other aspects of their lives. These are all choices we as a society can make.</p>
-<p>Or, we can let the massive tech corporations make them for us. Right now, they&#8217;re probably the most important factor in determining how AI is deployed and used in society. And much of what we see as the natural features of AI technologies are choices made by for-profit corporations. That they are obsequious. That they have been trained to provide an answer that will most satisfy the human, rather than the one that is correct, or expresses ignorance, or is least harmful to that human. Even the fact that AI chatbots and agents personify themselves is a design choice made by an organization trying to maximize market share and profit.</p>
-<p>We can build AI systems that augment people rather than replace them, that distribute power rather than concentrate it, and that support human agency rather than diminish it. Some of the ways to do this are already being talked about: making AI companies liable for the effects of their products and services; breaking up tech monopolies; removing external harms from AI by taxing and regulating the industry properly; building public AI as an alternative to corporate AI. But some of this might take us stepping outside the confines of the market system. As long as money controls politics, very little will get done.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html#comments" thr:count="10" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html/feed/atom/" thr:count="10" />
-			<thr:total>10</thr:total>
 			</entry>
 	</feed>
