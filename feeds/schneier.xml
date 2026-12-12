@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-11T12:04:04Z</updated>
+	<updated>2026-12-11T22:06:47Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,32 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html" />
+
+		<id>https://www.schneier.com/?p=72980</id>
+		<updated>2026-12-11T22:06:47Z</updated>
+		<published>2026-12-11T22:06:33Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html"><![CDATA[<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -49,9 +75,9 @@
 <p>Yet another reason to stay far, far away from cryptocurrencies.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html#comments" thr:count="2" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html/feed/atom/" thr:count="2" />
-			<thr:total>2</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html#comments" thr:count="24" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html/feed/atom/" thr:count="24" />
+			<thr:total>24</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -73,9 +99,9 @@
 <p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="5" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="5" />
-			<thr:total>5</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="4" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="4" />
+			<thr:total>4</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -122,9 +148,9 @@
 <p>If this is alarming, it&#8217;s in the same way that climate change is alarming. It&#8217;s very unlikely to kill us tomorrow, but waiting decades is nearly certain to be catastrophic.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html#comments" thr:count="14" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html/feed/atom/" thr:count="14" />
-			<thr:total>14</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -147,9 +173,9 @@
 <p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="33" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="33" />
-			<thr:total>33</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="35" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="35" />
+			<thr:total>35</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -205,9 +231,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="20" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="20" />
-			<thr:total>20</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="23" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="23" />
+			<thr:total>23</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -234,9 +260,9 @@
 <p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="9" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="9" />
-			<thr:total>9</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="10" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="10" />
+			<thr:total>10</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -305,30 +331,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html#comments" thr:count="8" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html/feed/atom/" thr:count="8" />
 			<thr:total>8</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Location Detection Using Quantum Mechanics]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html" />
-
-		<id>https://www.schneier.com/?p=73047</id>
-		<updated>2026-12-02T12:05:09Z</updated>
-		<published>2026-12-02T12:04:37Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="geolocation" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
-		<summary type="html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
-<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained...</p></blockquote>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
-<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained.</p>
-<p>The prover uses the bits to determine how to measure the photon and send back their results. If the result comes back within the expected time window imposed by the speed of light, and the statistical correlations look consistent, then the verifiers know the prover isn&#8217;t lying about their location.</p>
-<p>&#8220;This protocol is a bit like a quantum version of sonar or radar,&#8221; Shalm said. &#8220;Just like dolphins use the round-trip time of sound to map out their environment and judge distance, we use the timing of signals to locate where the quantum measurement took place.&#8221;</p></blockquote>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html#comments" thr:count="5" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html/feed/atom/" thr:count="5" />
-			<thr:total>5</thr:total>
 			</entry>
 	</feed>
