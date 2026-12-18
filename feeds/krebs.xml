@@ -12,7 +12,7 @@
 	<atom:link href="https://krebsonsecurity.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://krebsonsecurity.com</link>
 	<description>In-depth security news and investigation</description>
-	<lastBuildDate>Wed, 16 Dec 2026 03:59:11 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 13:26:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -86,7 +86,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/feed/</wfw:commentRss>
-			<slash:comments>20</slash:comments>
+			<slash:comments>24</slash:comments>
 		
 		
 			</item>
@@ -145,6 +145,8 @@
 <p>Sanders told KrebsOnSecurity that after some of his research was picked up in the news media, he received an administrative subpoena from the Treasury Department&#8217;s <strong>Office of Foreign Assets Control</strong> (OFAC), the agency charged with enforcing U.S. economic sanctions. The December 2025 notice from OFAC emphasized that it is against the law to transact with known or suspected sanctioned entities without a special dispensation or license from the agency.</p>
 <p>In February 2026, Sanders applied for the license with OFAC, but a copy of the reply shared by Sanders shows the agency recently declined to grant that privilege. The letter explained the denial by referencing <a href="https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions" target="_blank" rel="noopener">a new policy</a> instituted September 10, 2026, which establishes &#8220;a presumption of denial for Iran-related specific license applications except as required by law or in certain circumstances, such as a risk to life, limb, or environmental safety.&#8221;</p>
 <p>&#8220;How about the risk to life of service members that exists as a result of a lack of wallet labeling of Iranian exchanges, which require transacting to do?&#8221; Sanders replied to OFAC, which declined to budge on appeal. &#8220;It is wild that more meaningful sanctions enforcement work is established as taking place not by multi-billion dollar analytics firms or the government but by a journalist and a volunteer investigator.&#8221;</p>
+<p><strong>Update, Dec. 16, 7:40 p.m. ET:</strong> Mr. Sanders has shared a screenshot of a conversation he had recently with an online customer support representative for a service that allows people to buy followers for their social media accounts. Until quite recently, this service relied on Cryptomus/Heleket for payment processing. The representative confirmed that Enigmoss is indeed Heleket&#8217;s new service name, and that Heleket is moving &#8220;almost all of their regular clients over to it.&#8221;</p>
+<div id="attachment_74844" style="width: 634px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-74844" class=" wp-image-74844" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/smm-enigmoss.png" alt="" width="624" height="744" /><p id="caption-attachment-74844" class="wp-caption-text">Image credit: Richard Sanders.</p></div>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/feed/</wfw:commentRss>
@@ -577,9 +579,9 @@
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 22/23 objects using Memcached
+Object Caching 22/29 objects using Memcached
 Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-16 22:56:56 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-17 22:15:48 by W3 Total Cache
 -->

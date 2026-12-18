@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-16T12:03:36Z</updated>
+	<updated>2026-12-17T19:07:22Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,37 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[New Cryptanalytic Results Against ECC]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html" />
+
+		<id>https://www.schneier.com/?p=73172</id>
+		<updated>2026-12-17T19:07:22Z</updated>
+		<published>2026-12-17T12:06:30Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="cryptography" />
+		<summary type="html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
+<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
+<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
+<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
+<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated.</p>
+<p>Still, a drastic change in the trajectory of this line of attacks, in the span of just 12-24 hours.</p>
+<p>Note that the author of this work and Zhang himself are both academic cryptographer/mathematicians.</p></blockquote>
+<p>Did either of these cryptographers use AI to help them with their research? I actually don&#8217;t care. It&#8217;s a really exciting time in cryptography right now.</p>
+<p>Related: An amusing <a href="https//www.int08h.com/post/p-256-obituary/">obituary</a> for ECC P-256.</p>
+<p>EDITED TO ADD: Zhang used GPT 6.3 Astra.</p>
+<p>More <a href="https://scottaaronson.blog/?p=10496">commentary</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html#comments" thr:count="10" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html/feed/atom/" thr:count="10" />
+			<thr:total>10</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -36,9 +67,9 @@
 <p>Separately, <a href="https://archive.codenewsletter.ai/2130939600399106551">someone else</a> formalized the Indian constitution in LEAN.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="5" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="5" />
-			<thr:total>5</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="7" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="7" />
+			<thr:total>7</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -60,9 +91,9 @@
 <p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html#comments" thr:count="8" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html/feed/atom/" thr:count="8" />
-			<thr:total>8</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html#comments" thr:count="9" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html/feed/atom/" thr:count="9" />
+			<thr:total>9</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -145,9 +176,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html#comments" thr:count="21" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html/feed/atom/" thr:count="21" />
-			<thr:total>21</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html#comments" thr:count="23" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html/feed/atom/" thr:count="23" />
+			<thr:total>23</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -208,9 +239,9 @@
 <p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="7" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="7" />
-			<thr:total>7</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="8" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="8" />
+			<thr:total>8</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -285,37 +316,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="36" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="36" />
 			<thr:total>36</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Privacy Violations in LLMs]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" />
-
-		<id>https://www.schneier.com/?p=73055</id>
-		<updated>2026-12-07T12:03:26Z</updated>
-		<published>2026-12-07T12:03:20Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="leaks" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="supply chain" />
-		<summary type="html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
-<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
-<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
-<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
-<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p>
-<ul>
-<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
-<li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
-<li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</ul>
-</blockquote>
-<p>Details at the link.</p>
-<p>News <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">article</a>.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html#comments" thr:count="15" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html/feed/atom/" thr:count="15" />
-			<thr:total>15</thr:total>
 			</entry>
 	</feed>
