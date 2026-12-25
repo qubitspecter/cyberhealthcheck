@@ -98,7 +98,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 			</item>
@@ -277,7 +277,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 			</item>
@@ -591,9 +591,9 @@
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 21/45 objects using Memcached
-Page Caching using Memcached 
+Object Caching 19/44 objects using Memcached
+Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-23 23:06:45 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-24 22:52:20 by W3 Total Cache
 -->
