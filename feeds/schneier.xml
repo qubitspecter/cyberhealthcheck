@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-24T12:07:47Z</updated>
+	<updated>2026-12-25T22:01:45Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,28 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html" />
+
+		<id>https://www.schneier.com/?p=73176</id>
+		<updated>2026-12-25T22:01:45Z</updated>
+		<published>2026-12-25T22:01:41Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="3" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="3" />
+			<thr:total>3</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -38,9 +60,9 @@
 <p>Dumping 222 dense notes in one release ensures that titles and &#8220;proved in Lean&#8221; badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.</p></blockquote>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html#comments" thr:count="14" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html/feed/atom/" thr:count="14" />
-			<thr:total>14</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html#comments" thr:count="21" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html/feed/atom/" thr:count="21" />
+			<thr:total>21</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -82,9 +104,9 @@
 <p>AI is the latest such tool, one with enormous power and potential. But a tool can cut you if you hold it wrong&#8212;or if someone else grabs the handle.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html#comments" thr:count="12" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html/feed/atom/" thr:count="12" />
-			<thr:total>12</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -139,9 +161,9 @@
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html#comments" thr:count="18" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html/feed/atom/" thr:count="18" />
-			<thr:total>18</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html#comments" thr:count="22" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html/feed/atom/" thr:count="22" />
+			<thr:total>22</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -279,33 +301,5 @@
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html#comments" thr:count="0" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html/feed/atom/" thr:count="0" />
 			<thr:total>0</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[AI Solves J.O. Mauborgone’s 1915 Cipher]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html" />
-
-		<id>https://www.schneier.com/?p=73115</id>
-		<updated>2026-12-14T12:05:32Z</updated>
-		<published>2026-12-14T12:04:40Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="cryptography" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="LLM" />
-		<summary type="html"><![CDATA[<p>Another historical cipher is <a href="https://cyphersolver.com/mauborgne1915.html">solved</a> using AI.</p>
-<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>
-<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known...</p></blockquote>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"><![CDATA[<p>Another historical cipher is <a href="https://cyphersolver.com/mauborgne1915.html">solved</a> using AI.</p>
-<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>
-<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known.</p>
-<p>The system: A running key with odd shifts: each plaintext letter is moved back by an odd number of places set by the key letter under it, so every cipher letter has the opposite alphabet parity to its plaintext letter. The key text is the first two paragraphs of Part V, p. 357, of the Engineer Field Manual, with &#8220;Field fortification&#8221; replaced by &#8220;It&#8221;.</p>
-<p>How it was deciphered: By the contributor&#8217;s record, Claude Fable 5.2 (Anthropic), working at his direction, found the key text and the plaintext from the ciphertext alone on 11 November 2026. Checked here with a second decoder: the rule reproduces 489 of 499 letters, and 495 positions have an odd shift.</p></blockquote>
-<p>AI&#8217;s ability to go through an enormous amount of data, and combining different sources of data in different ways, make it uniquely capable of solving these historical systems.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html#comments" thr:count="7" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html/feed/atom/" thr:count="7" />
-			<thr:total>7</thr:total>
 			</entry>
 	</feed>
