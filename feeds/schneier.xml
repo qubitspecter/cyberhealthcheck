@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-29T03:13:57Z</updated>
+	<updated>2026-12-29T12:04:53Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,33 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[On the AI Cryptography “Crisis”]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html" />
+
+		<id>https://www.schneier.com/?p=73222</id>
+		<updated>2026-12-29T12:04:53Z</updated>
+		<published>2026-12-29T12:04:28Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="cryptography" />
+		<summary type="html"><![CDATA[<p>I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse.</p>
+<p>Peter Gutmann wrote a <a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">nice essay</a> about this:</p>
+<blockquote><p> Let&#8217;s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who&#8217;s-who of sites that were tested, including Amazon, Apple, Dell, eBay, HP, HSBC, LinkedIn, Match.com, PayPal, SBCGlobal, Twitter, US Bank, and Yahoo. Out of a total of nearly 12,000 DKIM-using domains, over 4,000 were using keys so weak that they could be broken by a dedicated individual. A full fourteen years later there were still nearly 2,500 organisations using keys under 1024 bits, alongside 18 who had published their DKIM private keys in the DNS...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"><![CDATA[<p>I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse.</p>
+<p>Peter Gutmann wrote a <a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">nice essay</a> about this:</p>
+<blockquote><p> Let&#8217;s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who&#8217;s-who of sites that were tested, including Amazon, Apple, Dell, eBay, HP, HSBC, LinkedIn, Match.com, PayPal, SBCGlobal, Twitter, US Bank, and Yahoo. Out of a total of nearly 12,000 DKIM-using domains, over 4,000 were using keys so weak that they could be broken by a dedicated individual. A full fourteen years later there were still nearly 2,500 organisations using keys under 1024 bits, alongside 18 who had published their DKIM private keys in the DNS.</p>
+<p>Aaaand&#8230; nothing happened. Despite many of the DKIM keys being laughably weak, there is no evidence that anyone ever attacked them because they weren&#8217;t protecting anything worth attacking. The lack of effectiveness was informally confirmed more than a decade later when an evaluation of a range of email providers and software that used DKIM (alongside other email-protection mechanisms like SPF and DMARC) found that all of them were vulnerable to a range of spoofing attacks, making the strength, or lack thereof, of the crypto used irrelevant.</p></blockquote>
+<p>Read the whole thing.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -43,9 +70,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 <p>Slashdot <a href="https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit">thread</a>.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html#comments" thr:count="7" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html/feed/atom/" thr:count="7" />
-			<thr:total>7</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -65,9 +92,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="16" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="16" />
-			<thr:total>16</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="22" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="22" />
+			<thr:total>22</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -166,9 +193,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 <blockquote><p>Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you&#8217;ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you&#8217;ll have to go into Muse&#8217;s Settings and open the Interests connector. From there, you&#8217;ll be able to ask the agent to remove interests you don&#8217;t want to share with Meta&#8217;s other apps.</p></blockquote>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html#comments" thr:count="30" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html/feed/atom/" thr:count="30" />
-			<thr:total>30</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html#comments" thr:count="32" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html/feed/atom/" thr:count="32" />
+			<thr:total>32</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -194,9 +221,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 <p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html#comments" thr:count="24" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html/feed/atom/" thr:count="24" />
-			<thr:total>24</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html#comments" thr:count="26" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html/feed/atom/" thr:count="26" />
+			<thr:total>26</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -279,29 +306,5 @@ reported by the author of the commit. The bug fix adds support for checking the 
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="12" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="12" />
 			<thr:total>12</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[AI Recovers Typing from Audio]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" />
-
-		<id>https://www.schneier.com/?p=73153</id>
-		<updated>2026-12-15T12:04:33Z</updated>
-		<published>2026-12-15T12:03:49Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="computer security" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="passwords" />
-		<summary type="html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
-<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
-]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&amp;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
-<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html#comments" thr:count="10" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html/feed/atom/" thr:count="10" />
-			<thr:total>10</thr:total>
 			</entry>
 	</feed>
