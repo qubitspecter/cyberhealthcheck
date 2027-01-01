@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-29T12:04:53Z</updated>
+	<updated>2026-12-31T17:03:09Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,28 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Dutch Court Bans Meta Smart Glasses]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html" />
+
+		<id>https://www.schneier.com/?p=73224</id>
+		<updated>2026-12-31T17:03:09Z</updated>
+		<published>2026-12-31T17:03:09Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="courts" /><category scheme="https://www.schneier.com/" term="Meta" /><category scheme="https://www.schneier.com/" term="Netherlands" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="videos" />
+		<summary type="html"><![CDATA[<p>A Dutch court <a href="https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"><![CDATA[<p>A Dutch court <a href="https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html#comments" thr:count="6" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html/feed/atom/" thr:count="6" />
+			<thr:total>6</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -37,9 +59,9 @@
 <p>Read the whole thing.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html#comments" thr:count="22" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html/feed/atom/" thr:count="22" />
-			<thr:total>22</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html#comments" thr:count="27" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html/feed/atom/" thr:count="27" />
+			<thr:total>27</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -70,9 +92,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 <p>Slashdot <a href="https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit">thread</a>.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html#comments" thr:count="19" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html/feed/atom/" thr:count="19" />
-			<thr:total>19</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html#comments" thr:count="18" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html/feed/atom/" thr:count="18" />
+			<thr:total>18</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -92,9 +114,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="23" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="23" />
-			<thr:total>23</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="18" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="18" />
+			<thr:total>18</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -193,9 +215,9 @@ reported by the author of the commit. The bug fix adds support for checking the 
 <blockquote><p>Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you&#8217;ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you&#8217;ll have to go into Muse&#8217;s Settings and open the Interests connector. From there, you&#8217;ll be able to ask the agent to remove interests you don&#8217;t want to share with Meta&#8217;s other apps.</p></blockquote>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html#comments" thr:count="36" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html/feed/atom/" thr:count="36" />
-			<thr:total>36</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html#comments" thr:count="30" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html/feed/atom/" thr:count="30" />
+			<thr:total>30</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -280,31 +302,5 @@ reported by the author of the commit. The bug fix adds support for checking the 
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html#comments" thr:count="13" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html/feed/atom/" thr:count="13" />
 			<thr:total>13</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[Hacking the Law]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html" />
-
-		<id>https://www.schneier.com/?p=73156</id>
-		<updated>2026-12-16T12:03:36Z</updated>
-		<published>2026-12-16T12:02:57Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="exploits" /><category scheme="https://www.schneier.com/" term="hacking" /><category scheme="https://www.schneier.com/" term="laws" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="noncomputer hacks" /><category scheme="https://www.schneier.com/" term="vulnerabilities" />
-		<summary type="html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
-<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
-<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now...</p>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
-<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
-<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now.</p>
-<p>Separately, <a href="https://archive.codenewsletter.ai/2130939600399106551">someone else</a> formalized the Indian constitution in LEAN.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="12" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="12" />
-			<thr:total>12</thr:total>
 			</entry>
 	</feed>
