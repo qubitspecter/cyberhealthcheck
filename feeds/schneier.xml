@@ -6,7 +6,7 @@
 	<title type="text">Schneier on Security</title>
 	<subtitle type="text"></subtitle>
 
-	<updated>2026-12-31T17:03:09Z</updated>
+	<updated>2027-01-01T22:02:33Z</updated>
 
 	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
 	<id>https://www.schneier.com/feed/atom/</id>
@@ -15,6 +15,32 @@
 	
 <icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
 	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: New Information on Prehistoric Squid Ancestors]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html" />
+
+		<id>https://www.schneier.com/?p=73228</id>
+		<updated>2027-01-01T22:02:33Z</updated>
+		<published>2027-01-01T22:01:41Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Interesting</a> article.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html"><![CDATA[<p><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Interesting</a> article.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html#comments" thr:count="4" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html/feed/atom/" thr:count="4" />
+			<thr:total>4</thr:total>
+			</entry>
+		<entry>
 		<author>
 			<name>Bruce Schneier</name>
 					</author>
@@ -32,9 +58,9 @@
 					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"><![CDATA[<p>A Dutch court <a href="https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html#comments" thr:count="6" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html/feed/atom/" thr:count="6" />
-			<thr:total>6</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html#comments" thr:count="17" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html/feed/atom/" thr:count="17" />
+			<thr:total>17</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -59,9 +85,9 @@
 <p>Read the whole thing.</p>
 ]]></content>
 		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html#comments" thr:count="27" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html/feed/atom/" thr:count="27" />
-			<thr:total>27</thr:total>
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html#comments" thr:count="28" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html/feed/atom/" thr:count="28" />
+			<thr:total>28</thr:total>
 			</entry>
 		<entry>
 		<author>
@@ -270,37 +296,6 @@ reported by the author of the commit. The bug fix adds support for checking the 
 		
 					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html#comments" thr:count="13" />
 			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html/feed/atom/" thr:count="13" />
-			<thr:total>13</thr:total>
-			</entry>
-		<entry>
-		<author>
-			<name>Bruce Schneier</name>
-					</author>
-
-		<title type="html"><![CDATA[New Cryptanalytic Results Against ECC]]></title>
-		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html" />
-
-		<id>https://www.schneier.com/?p=73172</id>
-		<updated>2026-12-17T19:07:22Z</updated>
-		<published>2026-12-17T12:06:30Z</published>
-		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="cryptography" />
-		<summary type="html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
-<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
-<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...</p></blockquote>]]></summary>
-
-					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
-<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
-<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated.</p>
-<p>Still, a drastic change in the trajectory of this line of attacks, in the span of just 12-24 hours.</p>
-<p>Note that the author of this work and Zhang himself are both academic cryptographer/mathematicians.</p></blockquote>
-<p>Did either of these cryptographers use AI to help them with their research? I actually don&#8217;t care. It&#8217;s a really exciting time in cryptography right now.</p>
-<p>Related: An amusing <a href="https//www.int08h.com/post/p-256-obituary/">obituary</a> for ECC P-256.</p>
-<p>EDITED TO ADD: Zhang used GPT 6.3 Astra.</p>
-<p>More <a href="https://scottaaronson.blog/?p=10496">commentary</a>.</p>
-]]></content>
-		
-					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html#comments" thr:count="13" />
-			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html/feed/atom/" thr:count="13" />
 			<thr:total>13</thr:total>
 			</entry>
 	</feed>
